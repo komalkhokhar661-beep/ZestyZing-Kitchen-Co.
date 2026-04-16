@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZestyZing Kitchen & Co. | Best Restaurant Experience</title>
+  <meta name="description" content="Order delicious food online or reserve your table today. ZestyZing Kitchen & Co. — Crafted flavors, unforgettable experiences.">
+  <meta name="keywords" content="restaurant, food, pizza, burger, pasta, online order, reserve table, ZestyZing">
+  <meta name="author" content="ZestyZing Kitchen & Co.">
+  <meta property="og:title" content="ZestyZing Kitchen & Co. | Best Restaurant Experience">
+  <meta property="og:description" content="Order delicious food online or reserve your table today.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+</head>
+<body>
+
+  <!-- ═══ Loading Screen ═══ -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loader-brand">ZestyZing 🔥</div>
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- ═══ Navigation ═══ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="ZestyZing Kitchen Home">
+        <div class="logo-icon">🔥</div>
+        <div class="logo-text">Zesty<span>Zing</span></div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reservation">Reserve</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <a href="#menu" class="btn btn-primary nav-order-btn">Order Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile navigation">
+    <a href="#hero">🏠 Home</a>
+    <a href="#about">👨‍🍳 About</a>
+    <a href="#menu">📋 Menu</a>
+    <a href="#offers">🎁 Offers</a>
+    <a href="#gallery">🖼️ Gallery</a>
+    <a href="#reservation">🪑 Reserve</a>
+    <a href="#reviews">⭐ Reviews</a>
+    <a href="#contact">📍 Contact</a>
+  </div>
+
+  <main>
+    <!-- ═══ 1. Hero Section ═══ -->
+    <section class="hero" id="hero" aria-label="Hero banner">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1920&q=80" 
+             alt="Beautifully plated gourmet food on a wooden table" loading="eager">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-badge">⭐ #1 Rated Restaurant in Town</div>
+        <h1>Ignite Your<br><span class="highlight">Tastebuds 🔥</span></h1>
+        <p class="hero-sub">Crafted flavors. Unforgettable experiences. Every dish tells a story of passion, freshness, and culinary mastery.</p>
+        <div class="hero-buttons">
+          <a href="#reservation" class="btn btn-primary">🪑 Reserve a Table</a>
+          <a href="#menu" class="btn btn-outline-white">📋 Explore Menu</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number">50+</div>
+            <div class="hero-stat-label">Dishes</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">10K+</div>
+            <div class="hero-stat-label">Happy Customers</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">4.9</div>
+            <div class="hero-stat-label">Rating</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true">
+        <div class="mouse"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ═══ 2. Signature Highlights ═══ -->
+    <section class="highlights section" id="highlights" aria-label="Our highlights">
+      <div class="container">
+        <div class="highlights-grid stagger-children reveal">
+          <div class="highlight-card">
+            <div class="highlight-icon"><span>🥬</span></div>
+            <h3>Fresh Ingredients</h3>
+            <p>Farm-to-table produce sourced daily from local organic farms for maximum freshness.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon"><span>👨‍🍳</span></div>
+            <h3>Master Chefs</h3>
+            <p>Our award-winning chefs bring 15+ years of culinary expertise to every plate.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon"><span>🚀</span></div>
+            <h3>Fast Delivery</h3>
+            <p>Lightning-fast delivery within 30 minutes or your next order is on us.</p>
+          </div>
+          <div class="highlight-card">
+            <div class="highlight-icon"><span>✨</span></div>
+            <h3>Premium Ambience</h3>
+            <p>An immersive dining experience with curated interiors and soothing live music.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 3. About & Story ═══ -->
+    <section class="section" id="about" aria-label="About ZestyZing">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image reveal-left">
+            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=800&q=80" 
+                 alt="Chef preparing gourmet dish in the kitchen" loading="lazy">
+            <div class="about-image-badge">
+              <div class="number">12+</div>
+              <div class="label">Years of Excellence</div>
+            </div>
+          </div>
+          <div class="about-content reveal-right">
+            <div class="section-tag">Our Story</div>
+            <h2 class="section-title">A Legacy of Flavor & Passion</h2>
+            <p class="about-text">Born in 2012, ZestyZing Kitchen & Co. started as a small family kitchen with a big dream — to revolutionize the way people experience food. What began as a passion project by Chef Arjun Malhotra has now become the city's most beloved culinary destination.</p>
+            <p class="about-text">Every dish at ZestyZing is a symphony of carefully selected ingredients, time-honored techniques, and bold innovation. We believe food isn't just sustenance — it's an experience, a memory, a celebration.</p>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon">✓</div>
+                <span>100% Organic, locally sourced ingredients</span>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">✓</div>
+                <span>Award-winning chefs with global expertise</span>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">✓</div>
+                <span>Sustainable & eco-friendly practices</span>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">✓</div>
+                <span>Rated #1 for customer satisfaction</span>
+              </div>
+            </div>
+            <a href="#menu" class="btn btn-primary">Explore Our Menu →</a>
+            <div class="chef-section">
+              <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=150&q=80" 
+                   alt="Chef Arjun Malhotra portrait" class="chef-avatar" loading="lazy">
+              <div class="chef-info">
+                <h4>Chef Arjun Malhotra</h4>
+                <p>Founder & Head Chef — "Cooking is love made visible."</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 4. Menu Section ═══ -->
+    <section class="section menu-section" id="menu" aria-label="Our menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Our Menu</div>
+          <h2 class="section-title">Explore Our Signature Dishes</h2>
+          <p class="section-subtitle">Handcrafted with love, plated with art. Discover flavors that leave you craving for more.</p>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" data-category="pizzas" role="tab" aria-selected="true">🍕 Pizzas</button>
+          <button class="menu-tab" data-category="burgers" role="tab" aria-selected="false">🍔 Burgers</button>
+          <button class="menu-tab" data-category="pasta" role="tab" aria-selected="false">🍝 Pasta</button>
+          <button class="menu-tab" data-category="starters" role="tab" aria-selected="false">🍗 Starters</button>
+          <button class="menu-tab" data-category="desserts" role="tab" aria-selected="false">🍰 Desserts</button>
+          <button class="menu-tab" data-category="drinks" role="tab" aria-selected="false">☕ Drinks</button>
+        </div>
+
+        <!-- Pizzas -->
+        <div class="menu-category active" id="cat-pizzas" role="tabpanel">
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80" alt="Margherita Pizza" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Bestseller</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Margherita</div>
+              <div class="menu-card-desc">Classic Italian with fresh mozzarella, basil & tangy tomato sauce</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹299</div>
+                <button class="add-to-cart-btn" data-name="Margherita" data-price="299" aria-label="Add Margherita to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" alt="Farmhouse Pizza" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Farmhouse</div>
+              <div class="menu-card-desc">Loaded with capsicum, onion, tomato, mushroom & olives</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹399</div>
+                <button class="add-to-cart-btn" data-name="Farmhouse" data-price="399" aria-label="Add Farmhouse to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1588315029754-2dd089d39a1a?w=400&q=80" alt="Paneer Tikka Pizza" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Chef's Pick</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Paneer Tikka</div>
+              <div class="menu-card-desc">Smoky tandoori paneer with mint chutney drizzle</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹449</div>
+                <button class="add-to-cart-btn" data-name="Paneer Tikka Pizza" data-price="449" aria-label="Add Paneer Tikka to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&q=80" alt="Chicken Supreme Pizza" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Chicken Supreme</div>
+              <div class="menu-card-desc">Loaded with chicken chunks, jalapeño & cheese burst crust</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹499</div>
+                <button class="add-to-cart-btn" data-name="Chicken Supreme" data-price="499" aria-label="Add Chicken Supreme to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=400&q=80" alt="Peri Peri Pizza" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Spicy 🌶️</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Peri Peri Pizza</div>
+              <div class="menu-card-desc">Fiery peri peri sauce with roasted peppers & mozzarella</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹459</div>
+                <button class="add-to-cart-btn" data-name="Peri Peri Pizza" data-price="459" aria-label="Add Peri Peri Pizza to cart">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Burgers -->
+        <div class="menu-category" id="cat-burgers" role="tabpanel">
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&q=80" alt="Classic Veg Burger" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Classic Veg</div>
+              <div class="menu-card-desc">Crispy veggie patty with fresh lettuce, tomato & our secret sauce</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹149</div>
+                <button class="add-to-cart-btn" data-name="Classic Veg Burger" data-price="149" aria-label="Add Classic Veg to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80" alt="Cheese Burst Burger" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Bestseller</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Cheese Burst</div>
+              <div class="menu-card-desc">Oozing cheddar cheese, caramelized onions & pickles</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹199</div>
+                <button class="add-to-cart-btn" data-name="Cheese Burst Burger" data-price="199" aria-label="Add Cheese Burst to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee15d?w=400&q=80" alt="Chicken Grill Burger" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Chicken Grill</div>
+              <div class="menu-card-desc">Flame-grilled chicken breast with smoky BBQ glaze</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹249</div>
+                <button class="add-to-cart-btn" data-name="Chicken Grill Burger" data-price="249" aria-label="Add Chicken Grill to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=400&q=80" alt="Double Patty Burger" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">XL</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Double Patty</div>
+              <div class="menu-card-desc">Two juicy patties stacked with double cheese & jalapeño</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹299</div>
+                <button class="add-to-cart-btn" data-name="Double Patty Burger" data-price="299" aria-label="Add Double Patty to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&q=80" alt="Spicy Zinger Burger" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Spicy 🌶️</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Spicy Zinger</div>
+              <div class="menu-card-desc">Crunchy spiced chicken fillet with habanero mayo</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹269</div>
+                <button class="add-to-cart-btn" data-name="Spicy Zinger" data-price="269" aria-label="Add Spicy Zinger to cart">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pasta -->
+        <div class="menu-category" id="cat-pasta" role="tabpanel">
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?w=400&q=80" alt="Alfredo White Sauce Pasta" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Creamy</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Alfredo White Sauce</div>
+              <div class="menu-card-desc">Rich & creamy parmesan alfredo with garlic breadstick</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹249</div>
+                <button class="add-to-cart-btn" data-name="Alfredo White Sauce" data-price="249" aria-label="Add Alfredo to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=400&q=80" alt="Arrabbiata Red Sauce Pasta" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Arrabbiata Red Sauce</div>
+              <div class="menu-card-desc">Spicy tomato sauce with garlic, chili flakes & fresh basil</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹229</div>
+                <button class="add-to-cart-btn" data-name="Arrabbiata Red Sauce" data-price="229" aria-label="Add Arrabbiata to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&q=80" alt="Pink Sauce Pasta" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Bestseller</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Pink Sauce Pasta</div>
+              <div class="menu-card-desc">Perfect blend of creamy & tangy with herbs and parmesan</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹269</div>
+                <button class="add-to-cart-btn" data-name="Pink Sauce Pasta" data-price="269" aria-label="Add Pink Sauce Pasta to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=400&q=80" alt="Chicken Cream Pasta" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Chicken Cream Pasta</div>
+              <div class="menu-card-desc">Grilled chicken tossed in creamy mushroom & truffle sauce</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹299</div>
+                <button class="add-to-cart-btn" data-name="Chicken Cream Pasta" data-price="299" aria-label="Add Chicken Cream Pasta to cart">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Starters -->
+        <div class="menu-category" id="cat-starters" role="tabpanel">
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80" alt="Paneer Tikka" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Chef's Pick</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Paneer Tikka</div>
+              <div class="menu-card-desc">Charcoal-grilled paneer cubes marinated in tandoori spices</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹249</div>
+                <button class="add-to-cart-btn" data-name="Paneer Tikka" data-price="249" aria-label="Add Paneer Tikka to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1608039829572-9b1234ef6954?w=400&q=80" alt="Chicken Wings" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Spicy 🌶️</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Chicken Wings</div>
+              <div class="menu-card-desc">Crispy golden wings tossed in fiery buffalo sauce</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹299</div>
+                <button class="add-to-cart-btn" data-name="Chicken Wings" data-price="299" aria-label="Add Chicken Wings to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1548507200-04e3e58ac112?w=400&q=80" alt="Spring Rolls" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Spring Rolls</div>
+              <div class="menu-card-desc">Crunchy vegetable rolls served with sweet chili dip</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹199</div>
+                <button class="add-to-cart-btn" data-name="Spring Rolls" data-price="199" aria-label="Add Spring Rolls to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=400&q=80" alt="Nachos with Cheese" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Nachos with Cheese</div>
+              <div class="menu-card-desc">Tortilla chips loaded with melted cheese, salsa & guacamole</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹179</div>
+                <button class="add-to-cart-btn" data-name="Nachos with Cheese" data-price="179" aria-label="Add Nachos to cart">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-category" id="cat-desserts" role="tabpanel">
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=400&q=80" alt="Chocolate Lava Cake" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Bestseller</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Chocolate Lava Cake</div>
+              <div class="menu-card-desc">Warm molten chocolate cake with vanilla ice cream</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹149</div>
+                <button class="add-to-cart-btn" data-name="Chocolate Lava Cake" data-price="149" aria-label="Add Lava Cake to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=400&q=80" alt="Red Velvet Cake" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Red Velvet Cake</div>
+              <div class="menu-card-desc">Velvety layers with cream cheese frosting & berry compote</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹179</div>
+                <button class="add-to-cart-btn" data-name="Red Velvet Cake" data-price="179" aria-label="Add Red Velvet to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1508737027454-e6454ef45afd?w=400&q=80" alt="Cheesecake" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Cheesecake</div>
+              <div class="menu-card-desc">New York style baked cheesecake with strawberry glaze</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹199</div>
+                <button class="add-to-cart-btn" data-name="Cheesecake" data-price="199" aria-label="Add Cheesecake to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=80" alt="Brownie with Ice Cream" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Sweet 🍫</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Brownie with Ice Cream</div>
+              <div class="menu-card-desc">Warm fudgy brownie topped with double-scoop vanilla ice cream</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹199</div>
+                <button class="add-to-cart-btn" data-name="Brownie with Ice Cream" data-price="199" aria-label="Add Brownie to cart">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-category" id="cat-drinks" role="tabpanel">
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Cold Coffee" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Popular</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Cold Coffee</div>
+              <div class="menu-card-desc">Rich espresso blended with ice cream & chocolate drizzle</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹129</div>
+                <button class="add-to-cart-btn" data-name="Cold Coffee" data-price="129" aria-label="Add Cold Coffee to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed514?w=400&q=80" alt="Mojito" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Mojito</div>
+              <div class="menu-card-desc">Fresh mint, lime & soda with a hint of brown sugar</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹119</div>
+                <button class="add-to-cart-btn" data-name="Mojito" data-price="119" aria-label="Add Mojito to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80" alt="Iced Tea" class="menu-card-image" loading="lazy">
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Iced Tea</div>
+              <div class="menu-card-desc">Refreshing peach iced tea with lemon & mint leaves</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹99</div>
+                <button class="add-to-cart-btn" data-name="Iced Tea" data-price="99" aria-label="Add Iced Tea to cart">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=400&q=80" alt="Smoothies" class="menu-card-image" loading="lazy">
+              <span class="menu-card-badge">Healthy 🥝</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-title">Smoothies</div>
+              <div class="menu-card-desc">Fresh fruit smoothie blend — mango, berry or tropical mix</div>
+              <div class="menu-card-footer">
+                <div class="menu-card-price">₹149</div>
+                <button class="add-to-cart-btn" data-name="Smoothies" data-price="149" aria-label="Add Smoothies to cart">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 5. Special Offers ═══ -->
+    <section class="section" id="offers" aria-label="Special offers">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Special Offers</div>
+          <h2 class="section-title">Deals You Can't Resist</h2>
+          <p class="section-subtitle">Grab these limited-time offers before they expire!</p>
+        </div>
+        <div class="offers-grid stagger-children reveal">
+          <div class="offer-card">
+            <span class="offer-emoji">🎉</span>
+            <h3 class="offer-title">Buy 1 Get 1 Free</h3>
+            <p class="offer-desc">Every weekend, enjoy our BOGO deal on all pizzas & burgers. Bring a friend!</p>
+            <div class="offer-code">BOGO2024</div>
+            <div class="countdown" data-hours="48">
+              <div class="countdown-item"><span class="countdown-value" id="cd1-h">00</span><span class="countdown-label">Hours</span></div>
+              <div class="countdown-item"><span class="countdown-value" id="cd1-m">00</span><span class="countdown-label">Mins</span></div>
+              <div class="countdown-item"><span class="countdown-value" id="cd1-s">00</span><span class="countdown-label">Secs</span></div>
+            </div>
+          </div>
+          <div class="offer-card">
+            <span class="offer-emoji">💥</span>
+            <h3 class="offer-title">Flat 20% OFF</h3>
+            <p class="offer-desc">First-time ordering? Get a flat 20% discount on your entire order. No minimum!</p>
+            <div class="offer-code">FIRST20</div>
+            <div class="countdown" data-hours="72">
+              <div class="countdown-item"><span class="countdown-value" id="cd2-h">00</span><span class="countdown-label">Hours</span></div>
+              <div class="countdown-item"><span class="countdown-value" id="cd2-m">00</span><span class="countdown-label">Mins</span></div>
+              <div class="countdown-item"><span class="countdown-value" id="cd2-s">00</span><span class="countdown-label">Secs</span></div>
+            </div>
+          </div>
+          <div class="offer-card">
+            <span class="offer-emoji">🍰</span>
+            <h3 class="offer-title">Free Dessert</h3>
+            <p class="offer-desc">Orders above ₹999 get a complimentary dessert of your choice. Sweet deal!</p>
+            <div class="offer-code">SWEET999</div>
+            <div class="countdown" data-hours="96">
+              <div class="countdown-item"><span class="countdown-value" id="cd3-h">00</span><span class="countdown-label">Hours</span></div>
+              <div class="countdown-item"><span class="countdown-value" id="cd3-m">00</span><span class="countdown-label">Mins</span></div>
+              <div class="countdown-item"><span class="countdown-value" id="cd3-s">00</span><span class="countdown-label">Secs</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 6. Reservation ═══ -->
+    <section class="section" id="reservation" aria-label="Table reservation">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Reserve a Table</div>
+          <h2 class="section-title">Book Your Perfect Evening</h2>
+          <p class="section-subtitle">Secure your spot at ZestyZing and let us create an unforgettable dining experience for you.</p>
+        </div>
+        <div class="reservation-grid">
+          <div class="reservation-info reveal-left">
+            <h3>Why Dine With Us?</h3>
+            <p>From the moment you walk in, our warm ambience, curated playlist, and world-class service will make you feel at home. Whether it's a date night, family gathering, or celebration — we've got you covered.</p>
+            <div class="reservation-perks">
+              <div class="perk">
+                <span class="perk-icon">🎵</span>
+                <div class="perk-text">
+                  <h4>Live Music Nights</h4>
+                  <p>Enjoy live acoustic sessions every Friday & Saturday</p>
+                </div>
+              </div>
+              <div class="perk">
+                <span class="perk-icon">🌿</span>
+                <div class="perk-text">
+                  <h4>Rooftop Garden Seating</h4>
+                  <p>Dine under the stars in our beautiful open-air terrace</p>
+                </div>
+              </div>
+              <div class="perk">
+                <span class="perk-icon">🎂</span>
+                <div class="perk-text">
+                  <h4>Special Celebrations</h4>
+                  <p>Complimentary cake & décor for birthday bookings</p>
+                </div>
+              </div>
+              <div class="perk">
+                <span class="perk-icon">🍷</span>
+                <div class="perk-text">
+                  <h4>Premium Bar</h4>
+                  <p>Craft cocktails & curated wine list by our mixologist</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reservation-form-card reveal-right">
+            <h3 style="font-family: var(--font-heading); font-size: 1.4rem; font-weight: 700; margin-bottom: 28px;">📋 Fill in Your Details</h3>
+            <form id="reservationForm" novalidate>
+              <div class="form-group">
+                <label for="resName">Full Name *</label>
+                <input type="text" id="resName" class="form-input" placeholder="John Doe" required>
+                <p class="form-error" id="resNameError">Please enter your full name</p>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resPhone">Phone Number *</label>
+                  <input type="tel" id="resPhone" class="form-input" placeholder="+91 98765 43210" required>
+                  <p class="form-error" id="resPhoneError">Enter a valid 10-digit phone number</p>
+                </div>
+                <div class="form-group">
+                  <label for="resGuests">Number of Guests *</label>
+                  <input type="number" id="resGuests" class="form-input" placeholder="2" min="1" max="20" required>
+                  <p class="form-error" id="resGuestsError">Enter guests (1–20)</p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resDate">Date *</label>
+                  <input type="date" id="resDate" class="form-input" required>
+                  <p class="form-error" id="resDateError">Please select a date</p>
+                </div>
+                <div class="form-group">
+                  <label for="resTime">Time *</label>
+                  <input type="time" id="resTime" class="form-input" required>
+                  <p class="form-error" id="resTimeError">Please select a time</p>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="resNotes">Special Requests</label>
+                <input type="text" id="resNotes" class="form-input" placeholder="Birthday celebration, window seat, etc.">
+              </div>
+              <button type="submit" class="btn btn-primary submit-btn">🪑 Reserve My Table</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 7. Payment Section ═══ -->
+    <section class="section payment-section" id="payment" aria-label="Payment">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Checkout</div>
+          <h2 class="section-title">Quick & Secure Payment</h2>
+          <p class="section-subtitle">Choose your preferred payment method and place your order in seconds.</p>
+        </div>
+        <div class="payment-grid">
+          <div class="payment-methods reveal-left">
+            <h3>💳 Select Payment Method</h3>
+            <div class="payment-option selected" data-method="upi">
+              <div class="payment-radio"></div>
+              <span class="payment-icon">📱</span>
+              <div>
+                <div class="payment-label">UPI Payment</div>
+                <div class="payment-sublabel">Google Pay, PhonePe, Paytm</div>
+              </div>
+            </div>
+            <div class="payment-option" data-method="card">
+              <div class="payment-radio"></div>
+              <span class="payment-icon">💳</span>
+              <div>
+                <div class="payment-label">Credit / Debit Card</div>
+                <div class="payment-sublabel">Visa, Mastercard, RuPay</div>
+              </div>
+            </div>
+            <div class="payment-option" data-method="wallet">
+              <div class="payment-radio"></div>
+              <span class="payment-icon">👛</span>
+              <div>
+                <div class="payment-label">Digital Wallet</div>
+                <div class="payment-sublabel">Paytm Wallet, Amazon Pay</div>
+              </div>
+            </div>
+            <div class="payment-option" data-method="cod">
+              <div class="payment-radio"></div>
+              <span class="payment-icon">💵</span>
+              <div>
+                <div class="payment-label">Cash on Delivery</div>
+                <div class="payment-sublabel">Pay when you receive</div>
+              </div>
+            </div>
+
+            <div class="card-form" id="cardForm" style="display: none;">
+              <div class="form-group">
+                <label for="cardNumber">Card Number</label>
+                <input type="text" id="cardNumber" class="form-input" placeholder="1234 5678 9012 3456" maxlength="19">
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cardExpiry">Expiry Date</label>
+                  <input type="text" id="cardExpiry" class="form-input" placeholder="MM/YY" maxlength="5">
+                </div>
+                <div class="form-group">
+                  <label for="cardCvv">CVV</label>
+                  <input type="text" id="cardCvv" class="form-input" placeholder="•••" maxlength="3">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-summary reveal-right" id="orderSummary">
+            <h3>📦 Order Summary</h3>
+            <div class="order-items" id="orderItems">
+              <div class="empty-cart">
+                <div class="empty-cart-icon">🛒</div>
+                <p>Your cart is empty. Browse the menu and add items!</p>
+              </div>
+            </div>
+            <div id="orderTotals" style="display: none;">
+              <div class="order-divider"></div>
+              <div class="order-total-row">
+                <span>Subtotal</span>
+                <span id="subtotalAmount">₹0</span>
+              </div>
+              <div class="order-total-row">
+                <span>Delivery Fee</span>
+                <span>₹49</span>
+              </div>
+              <div class="order-total-row">
+                <span>Tax (5%)</span>
+                <span id="taxAmount">₹0</span>
+              </div>
+              <div class="order-total-row total">
+                <span>Total</span>
+                <span id="totalAmount">₹0</span>
+              </div>
+            </div>
+            <button class="btn btn-primary pay-btn" id="payBtn" style="display: none;">🔒 Pay Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 8. Gallery ═══ -->
+    <section class="section" id="gallery" aria-label="Photo gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Gallery</div>
+          <h2 class="section-title">A Visual Feast</h2>
+          <p class="section-subtitle">Step inside ZestyZing — where every corner tells a story and every plate is a canvas.</p>
+        </div>
+        <div class="gallery-grid reveal-scale">
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="ZestyZing restaurant interior with warm lighting" loading="lazy">
+            <div class="gallery-overlay"><span>Our Beautiful Interior ✨</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&q=80" alt="Bar area with craft cocktails" loading="lazy">
+            <div class="gallery-overlay"><span>Craft Cocktails 🍹</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Beautifully plated gourmet dish" loading="lazy">
+            <div class="gallery-overlay"><span>Gourmet Plating 🍽️</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&q=80" alt="Chef preparing food in kitchen" loading="lazy">
+            <div class="gallery-overlay"><span>Chef in Action 👨‍🍳</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Outdoor dining ambience" loading="lazy">
+            <div class="gallery-overlay"><span>Al Fresco Dining 🌙</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=400&q=80" alt="Fresh ingredients on display" loading="lazy">
+            <div class="gallery-overlay"><span>Farm Fresh 🥬</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 9. Reviews ═══ -->
+    <section class="section" id="reviews" aria-label="Customer reviews" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Testimonials</div>
+          <h2 class="section-title">Loved by Thousands</h2>
+          <p class="section-subtitle">Don't just take our word for it — here's what our guests have to say.</p>
+        </div>
+        <div class="reviews-carousel" id="reviewsCarousel">
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">Best food experience ever! The Margherita pizza was out of this world. The ambience is perfect for a date night. Will definitely be back!</p>
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <div class="review-author">
+              <div class="review-avatar">AS</div>
+              <div>
+                <div class="review-name">Aisha Sharma</div>
+                <div class="review-role">Food Blogger</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">The Paneer Tikka Pizza is a game-changer! Never had anything like it. Fast delivery, piping hot, and the packaging was premium too.</p>
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <div class="review-author">
+              <div class="review-avatar">RK</div>
+              <div>
+                <div class="review-name">Rahul Kapoor</div>
+                <div class="review-role">Regular Customer</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">Celebrated my birthday here and the team went above and beyond! Free cake, decorations, and the live music was the cherry on top. 10/10!</p>
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <div class="review-author">
+              <div class="review-avatar">PM</div>
+              <div>
+                <div class="review-name">Priya Mehta</div>
+                <div class="review-role">Celebrating Customer</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">The Pink Sauce Pasta is now my comfort food. Creamy, flavorful, and perfectly portioned. The cold coffee is a must-try too!</p>
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <div class="review-author">
+              <div class="review-avatar">VN</div>
+              <div>
+                <div class="review-name">Vikram Nair</div>
+                <div class="review-role">Pasta Enthusiast</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">We order from ZestyZing every Friday. The whole family loves it. The kids go crazy for the Cheese Burst burger — we need a bigger size! 😄</p>
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <div class="review-author">
+              <div class="review-avatar">SG</div>
+              <div>
+                <div class="review-name">Sneha Gupta</div>
+                <div class="review-role">Family of Foodies</div>
+              </div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-quote">"</div>
+            <p class="review-text">As a chef myself, I'm impressed by the quality. The chocolate lava cake rivals the best I've had in Paris. ZestyZing is truly world-class.</p>
+            <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            <div class="review-author">
+              <div class="review-avatar">DJ</div>
+              <div>
+                <div class="review-name">David Johnson</div>
+                <div class="review-role">Professional Chef</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevReview" aria-label="Previous review">←</button>
+          <button class="carousel-btn" id="nextReview" aria-label="Next review">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ 10. Contact & Location ═══ -->
+    <section class="section" id="contact" aria-label="Contact information">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-tag">Get in Touch</div>
+          <h2 class="section-title">Visit Us or Say Hello</h2>
+          <p class="section-subtitle">We'd love to hear from you! Reach out for reservations, catering, or just to say hi.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="reveal-left">
+            <div class="contact-info-cards">
+              <div class="contact-card">
+                <div class="contact-card-icon">📍</div>
+                <div class="contact-card-text">
+                  <h4>Our Location</h4>
+                  <p>42 Culinary Avenue, Food Street<br>Mumbai, Maharashtra 400001</p>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-card-icon">📞</div>
+                <div class="contact-card-text">
+                  <h4>Call Us</h4>
+                  <p>+91 98765 43210<br>+91 87654 32109</p>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-card-icon">✉️</div>
+                <div class="contact-card-text">
+                  <h4>Email Us</h4>
+                  <p>hello@zestyzing.com<br>reservations@zestyzing.com</p>
+                </div>
+              </div>
+              <div class="contact-card">
+                <div class="contact-card-icon">🕐</div>
+                <div class="contact-card-text">
+                  <h4>Opening Hours</h4>
+                  <p>Mon–Fri: 11:00 AM – 11:00 PM<br>Sat–Sun: 10:00 AM – 12:00 AM</p>
+                </div>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Instagram">📸</a>
+              <a href="#" class="social-link" aria-label="Facebook">📘</a>
+              <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+              <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+              <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+            </div>
+          </div>
+          <div class="contact-map reveal-right">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.8530927999394!2d72.83260817490666!3d18.93195028221928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d1c73a0d5cad%3A0xc70a25a7209c733c!2sMumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
+                    title="ZestyZing Kitchen location on Google Maps"></iframe>
+          </div>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="newsletter reveal">
+          <h3>📬 Stay in the Loop!</h3>
+          <p>Subscribe for exclusive deals, new menu drops, and foodie updates delivered straight to your inbox.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" class="newsletter-input" placeholder="Enter your email address" required id="newsletterEmail">
+            <button type="submit" class="newsletter-btn">Subscribe →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══ Footer ═══ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon">🔥</div>
+            <div class="logo-text">Zesty<span>Zing</span></div>
+          </div>
+          <p>Crafted flavors, unforgettable experiences. Born from passion, served with love since 2012.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">📸</a>
+            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+            <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About Us</a>
+          <a href="#menu">Our Menu</a>
+          <a href="#offers">Special Offers</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#reservation">Reserve Table</a>
+          <a href="#payment">Order Online</a>
+          <a href="#">Catering</a>
+          <a href="#">Private Events</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#contact">Contact Us</a>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 ZestyZing Kitchen & Co. All rights reserved.</p>
+        <p>Made with ❤️ for food lovers everywhere</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ Chatbot Widget ═══ -->
+  <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat assistant">💬</button>
+  <div class="chatbot-window" id="chatbotWindow" role="dialog" aria-label="Chat assistant">
+    <div class="chatbot-header">
+      <div class="chatbot-avatar">🤖</div>
+      <div class="chatbot-header-info">
+        <h4>ZestyBot</h4>
+        <p>Always here to help!</p>
+      </div>
+      <button class="chatbot-close" id="chatbotClose" aria-label="Close chat">✕</button>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="chat-message bot">Hey there! 👋 Welcome to ZestyZing Kitchen! How can I help you today?</div>
+    </div>
+    <div class="chatbot-quick-replies" id="quickReplies">
+      <button class="quick-reply" data-reply="Show Menu">📋 Show Menu</button>
+      <button class="quick-reply" data-reply="Book Table">🪑 Book Table</button>
+      <button class="quick-reply" data-reply="Today's Offers">🎁 Today's Offers</button>
+      <button class="quick-reply" data-reply="Contact Info">📍 Contact Info</button>
+    </div>
+    <div class="chatbot-input">
+      <input type="text" id="chatInput" placeholder="Type a message..." aria-label="Chat message input">
+      <button id="chatSend" aria-label="Send message">➤</button>
+    </div>
+  </div>
+
+  <!-- ═══ Floating Order Button ═══ -->
+  <div class="floating-order" id="floatingOrder">
+    <button class="floating-order-btn" id="floatingOrderBtn">
+      🛒 Order Now
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+
+  <!-- ═══ Order Summary Popup ═══ -->
+  <div class="order-popup-overlay" id="orderPopupOverlay"></div>
+  <div class="order-popup" id="orderPopup">
+    <div class="order-popup-header">
+      <h3>🛒 Your Cart</h3>
+      <button class="order-popup-close" id="orderPopupClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="order-popup-body" id="orderPopupBody">
+      <!-- Cart items render here -->
+    </div>
+    <div class="order-popup-footer" id="orderPopupFooter">
+      <div class="order-total-row total">
+        <span>Total</span>
+        <span id="popupTotal">₹0</span>
+      </div>
+      <a href="#payment" class="btn btn-primary submit-btn" id="checkoutBtn" onclick="closeOrderPopup()">Proceed to Checkout →</a>
+    </div>
+  </div>
+
+  <!-- ═══ Reservation Confirmation Modal ═══ -->
+  <div class="modal-overlay" id="confirmationModal">
+    <div class="modal">
+      <div class="modal-icon">✅</div>
+      <h3>Table Reserved!</h3>
+      <p>Your reservation has been confirmed. We look forward to welcoming you at ZestyZing Kitchen & Co.! 🎉</p>
+      <button class="btn btn-primary modal-close-btn" id="modalClose">Done</button>
+    </div>
+  </div>
+
+  <!-- ═══ Payment Success Modal ═══ -->
+  <div class="modal-overlay" id="paymentModal">
+    <div class="modal">
+      <div class="modal-icon" style="background: rgba(255, 122, 0, 0.1);">🎉</div>
+      <h3>Order Placed!</h3>
+      <p>Your payment was successful! Your delicious food is being prepared. Estimated delivery: 30-40 minutes. 🍕</p>
+      <button class="btn btn-primary modal-close-btn" id="paymentModalClose">Track Order</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
